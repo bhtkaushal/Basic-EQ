@@ -1,6 +1,6 @@
 # Basic-EQ
 
-A real-time stereo parametric equalizer audio plugin built in C++20 using the [JUCE](https://juce.com/) DSP framework and CMake, built for the purpose of learning and getting comfortable with JUCE, C++ and DSP math/concepts.
+A real-time stereo parametric equalizer audio plugin built in C++20 using the [JUCE](https://juce.com/) DSP framework and CMake, for the purpose of learning and getting comfortable with JUCE, C++ and DSP math/concepts.
 
 ## Overview
 
